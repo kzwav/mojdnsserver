@@ -12,3 +12,4 @@ jenkins     IN  A       192.168.56.102
 www     IN  A       192.168.56.102
 @     IN  A       192.168.56.102
 nowy    IN  A   192.168.56.101
+testownik    IN  A   192.168.56.123
